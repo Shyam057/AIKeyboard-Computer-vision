@@ -4,7 +4,6 @@ cap=cv2.VideoCapture(0)
 cap.set(3,1280)
 cap.set(4,720)
 
-
 detector=HandDetector(detectionCon=0.8)
 
 class Button():
